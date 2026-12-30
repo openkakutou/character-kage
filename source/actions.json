@@ -34,6 +34,8 @@
     {"sprite": [5070, 10], "of": "KK trip@5"},
     {"sprite": [5070, 20], "of": "KK trip@5"}
   ],
+  "hurt": "KK_hit_high@4",
+  "head": 0.27,
   "actions": [
     {"n": 0, "move": "KK stance", "ticks": [0, 8, 16, 24, 32, 40], "times": [7, 7, 7, 7, 7, 7]},
     {"n": 5, "move": "KK turn", "ticks": [2, 4, 6], "times": [2, 2, 2]},
