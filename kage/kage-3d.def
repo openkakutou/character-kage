@@ -1,0 +1,26 @@
+; Kagé in 3D, for OpenKakutou only: the moves of kage.def, the model in place of the pictures of the body
+
+[Info]
+name = "Kage 3D"
+displayname = "Kage 3D"
+versiondate = 12,30,2026
+mugenversion = 1.0
+author = "OpenKakutou"
+pal.defaults = 1,2
+localcoord = 1280,960
+
+[Files]
+cmd = kage.cmd
+cns = kage.cns
+st = kage.cns
+stcommon = common1.cns
+sprite = kage.sff
+anim = kage-3d.air
+model = kage.glb
+sound = kage.snd
+
+[Palette Keymap]
+x = 1
+y = 2
+a = 1
+b = 2

@@ -1,0 +1,1327 @@
+; Made by tools/pack from actions.json: change that file, not this one.
+
+; KK stance
+[Begin Action 0]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK stance, 0, 7
+Pose3D: KK stance, 8, 7
+Pose3D: KK stance, 16, 7
+Pose3D: KK stance, 24, 7
+Pose3D: KK stance, 32, 7
+Pose3D: KK stance, 40, 7
+
+; KK turn
+[Begin Action 5]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK turn, 2, 2
+Pose3D: KK turn, 4, 2
+Pose3D: KK turn, 6, 2
+
+; KK crouch down
+[Begin Action 6]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch down, 3, 3
+Pose3D: KK crouch down, 6, 3
+
+; KK crouch down
+[Begin Action 10]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch down, 1, 2
+Pose3D: KK crouch down, 3, 2
+Pose3D: KK crouch down, 5, 2
+
+; KK crouch down
+[Begin Action 11]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch down, 6, -1
+
+; KK crouch down
+[Begin Action 12]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK crouch down, 5, 2
+Pose3D: KK crouch down, 3, 2
+Pose3D: KK crouch down, 1, 2
+
+; KK walk
+[Begin Action 20]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK walk, 0, 4
+Pose3D: KK walk, 3, 4
+Pose3D: KK walk, 6, 4
+Pose3D: KK walk, 9, 4
+Pose3D: KK walk, 12, 4
+Pose3D: KK walk, 16, 4
+Pose3D: KK walk, 19, 4
+Pose3D: KK walk, 22, 4
+Pose3D: KK walk, 25, 4
+Pose3D: KK walk, 28, 4
+
+; KK walk
+[Begin Action 21]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK walk, 28, 4
+Pose3D: KK walk, 25, 4
+Pose3D: KK walk, 22, 4
+Pose3D: KK walk, 19, 4
+Pose3D: KK walk, 16, 4
+Pose3D: KK walk, 12, 4
+Pose3D: KK walk, 9, 4
+Pose3D: KK walk, 6, 4
+Pose3D: KK walk, 3, 4
+Pose3D: KK walk, 0, 4
+
+; KK crouch down
+[Begin Action 40]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK crouch down, 2, 2
+Pose3D: KK crouch down, 4, 2
+
+; KK jump
+[Begin Action 41]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK jump, 0, 3
+Pose3D: KK jump, 5, 3
+Pose3D: KK jump, 10, 4
+Pose3D: KK jump, 15, 5
+Pose3D: KK jump, 20, 6
+Pose3D: KK jump, 26, 5
+Pose3D: KK jump, 32, 4
+Pose3D: KK jump, 37, 4
+Pose3D: KK jump, 42, -1
+
+; KK flip
+[Begin Action 42]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK flip, 0, 4
+Pose3D: KK flip, 6, 4
+Pose3D: KK flip, 10, 4
+Pose3D: KK flip, 14, 4
+Pose3D: KK flip, 18, 4
+Pose3D: KK flip, 22, 4
+Pose3D: KK flip, 24, 4
+Pose3D: KK flip, 28, 4
+Pose3D: KK flip, 36, -1
+
+; KK flip
+[Begin Action 43]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK flip, 36, 4
+Pose3D: KK flip, 28, 4
+Pose3D: KK flip, 24, 4
+Pose3D: KK flip, 22, 4
+Pose3D: KK flip, 18, 4
+Pose3D: KK flip, 14, 4
+Pose3D: KK flip, 10, 4
+Pose3D: KK flip, 6, 4
+Pose3D: KK flip, 0, -1
+
+; KK crouch down
+[Begin Action 47]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK crouch down, 4, 2
+Pose3D: KK crouch down, 2, 3
+
+; KK run
+[Begin Action 100]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK run, 0, 3
+Pose3D: KK run, 2, 3
+Pose3D: KK run, 4, 3
+Pose3D: KK run, 6, 3
+Pose3D: KK run, 8, 3
+Pose3D: KK run, 10, 3
+Pose3D: KK run, 12, 3
+Pose3D: KK run, 14, 3
+
+; KK guard air
+[Begin Action 105]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK guard air, 0, -1
+
+; KK guard
+[Begin Action 120]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK guard, 2, 1
+Pose3D: KK guard, 4, 1
+
+; KK guard low
+[Begin Action 121]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK guard low, 2, 1
+Pose3D: KK guard low, 4, 1
+
+; KK guard air
+[Begin Action 122]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK guard air, 2, 1
+Pose3D: KK guard air, 4, 1
+
+; KK guard
+[Begin Action 130]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK guard, 4, -1
+
+; KK guard low
+[Begin Action 131]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK guard low, 4, -1
+
+; KK guard air
+[Begin Action 132]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK guard air, 4, -1
+
+; KK guard
+[Begin Action 140]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK guard, 4, 2
+Pose3D: KK guard, 2, 2
+
+; KK guard low
+[Begin Action 141]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK guard low, 4, 2
+Pose3D: KK guard low, 2, 2
+
+; KK guard air
+[Begin Action 142]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK guard air, 4, 2
+Pose3D: KK guard air, 2, 2
+
+; KK guard
+[Begin Action 150]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK guard, 8, 4
+Pose3D: KK guard, 11, 3
+Pose3D: KK guard, 14, -1
+
+; KK guard low
+[Begin Action 151]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK guard low, 8, 4
+Pose3D: KK guard low, 11, 3
+Pose3D: KK guard low, 14, -1
+
+; KK guard air
+[Begin Action 152]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK guard air, 4, -1
+
+; KK dizzy
+[Begin Action 170]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK dizzy, 0, 10
+Pose3D: KK dizzy, 10, 10
+Pose3D: KK dizzy, 20, 10
+Pose3D: KK dizzy, 30, 10
+
+; KK stance
+[Begin Action 175]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK stance, 0, 10
+Pose3D: KK stance, 20, 10
+Pose3D: KK stance, 40, 10
+
+; KK win
+[Begin Action 181]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK win, 4, 4
+Pose3D: KK win, 10, 6
+Pose3D: KK win, 16, 6
+Pose3D: KK win, 22, 6
+Pose3D: KK win, 28, 6
+Pose3D: KK win, 36, 6
+Pose3D: KK win, 50, -1
+
+; KK intro
+[Begin Action 191]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK intro, 0, 20
+Pose3D: KK intro, 14, 14
+Pose3D: KK intro, 20, 4
+Pose3D: KK intro, 26, 22
+Pose3D: KK intro, 40, 5
+Pose3D: KK intro, 45, 5
+Pose3D: KK intro, 50, 4
+
+; KK hit high
+[Begin Action 5000]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit high, 2, -1
+
+; KK hit high
+[Begin Action 5001]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit high, 3, -1
+
+; KK hit high
+[Begin Action 5002]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit high, 2, 2
+Pose3D: KK hit high, 4, -1
+
+; KK hit high
+[Begin Action 5005]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit high, 2, 2
+Pose3D: KK hit high, 13, 2
+Pose3D: KK hit high, 15, 2
+
+; KK hit high
+[Begin Action 5006]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit high, 3, 3
+Pose3D: KK hit high, 10, 3
+Pose3D: KK hit high, 13, 2
+Pose3D: KK hit high, 15, 2
+
+; KK hit high
+[Begin Action 5007]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit high, 4, 4
+Pose3D: KK hit high, 7, 3
+Pose3D: KK hit high, 10, 3
+Pose3D: KK hit high, 13, 2
+Pose3D: KK hit high, 15, 2
+
+; KK hit low
+[Begin Action 5010]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit low, 2, -1
+
+; KK hit low
+[Begin Action 5011]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit low, 3, -1
+
+; KK hit low
+[Begin Action 5012]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit low, 2, 2
+Pose3D: KK hit low, 4, -1
+
+; KK hit low
+[Begin Action 5015]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit low, 2, 2
+Pose3D: KK hit low, 13, 2
+Pose3D: KK hit low, 15, 2
+
+; KK hit low
+[Begin Action 5016]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit low, 3, 3
+Pose3D: KK hit low, 10, 3
+Pose3D: KK hit low, 13, 2
+Pose3D: KK hit low, 15, 2
+
+; KK hit low
+[Begin Action 5017]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK hit low, 4, 4
+Pose3D: KK hit low, 7, 3
+Pose3D: KK hit low, 10, 3
+Pose3D: KK hit low, 13, 2
+Pose3D: KK hit low, 15, 2
+
+; KK hit crouch
+[Begin Action 5020]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK hit crouch, 2, -1
+
+; KK hit crouch
+[Begin Action 5021]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK hit crouch, 3, -1
+
+; KK hit crouch
+[Begin Action 5022]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK hit crouch, 2, 2
+Pose3D: KK hit crouch, 4, -1
+
+; KK hit crouch
+[Begin Action 5025]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK hit crouch, 2, 2
+Pose3D: KK hit crouch, 13, 2
+Pose3D: KK hit crouch, 15, 2
+
+; KK hit crouch
+[Begin Action 5026]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK hit crouch, 3, 3
+Pose3D: KK hit crouch, 10, 3
+Pose3D: KK hit crouch, 13, 2
+Pose3D: KK hit crouch, 15, 2
+
+; KK hit crouch
+[Begin Action 5027]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK hit crouch, 4, 4
+Pose3D: KK hit crouch, 7, 3
+Pose3D: KK hit crouch, 10, 3
+Pose3D: KK hit crouch, 13, 2
+Pose3D: KK hit crouch, 15, 2
+
+; KK fall
+[Begin Action 5030]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK fall, 2, 3
+Pose3D: KK fall, 4, 3
+Pose3D: KK fall, 6, -1
+
+; KK fall
+[Begin Action 5035]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK fall, 6, 4
+Pose3D: KK fall, 8, 4
+
+; KK guard air
+[Begin Action 5040]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK guard air, 0, -1
+
+; KK fall
+[Begin Action 5050]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK fall, 8, 5
+Pose3D: KK fall, 12, 5
+Pose3D: KK fall, 16, -1
+
+; KK fall
+[Begin Action 5060]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK fall, 16, 5
+Pose3D: KK fall, 22, 5
+Pose3D: KK fall, 28, -1
+
+; KK trip
+[Begin Action 5070]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK trip, 2, 3
+Pose3D: KK trip, 5, -1
+
+; KK down
+[Begin Action 5080]
+Clsn2Default: 1
+ Clsn2[0] = -177,-71, 188,0
+Pose3D: KK down, 5, -1
+
+; KK fall
+[Begin Action 5090]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK fall, 12, 4
+Pose3D: KK fall, 16, -1
+
+; KK down
+[Begin Action 5100]
+Clsn2Default: 1
+ Clsn2[0] = -177,-71, 188,0
+Pose3D: KK down, 5, 3
+
+; KK down
+[Begin Action 5110]
+Clsn2Default: 1
+ Clsn2[0] = -177,-71, 188,0
+Pose3D: KK down, 5, -1
+
+; KK rise
+[Begin Action 5120]
+Pose3D: KK rise, 2, 3
+Pose3D: KK rise, 5, 4
+Pose3D: KK rise, 7, 4
+Pose3D: KK rise, 10, 3
+Pose3D: KK rise, 13, 4
+Pose3D: KK rise, 16, 3
+Pose3D: KK rise, 19, 3
+Pose3D: KK rise, 22, 2
+
+; KK down
+[Begin Action 5150]
+Clsn2Default: 1
+ Clsn2[0] = -177,-71, 188,0
+Pose3D: KK down, 5, -1
+
+; KK down
+[Begin Action 5160]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK down, 0, -1
+
+; KK down
+[Begin Action 5170]
+Clsn2Default: 1
+ Clsn2[0] = -177,-71, 188,0
+Pose3D: KK down, 2, 2
+Pose3D: KK down, 5, 3
+
+; KK rise
+[Begin Action 5200]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK rise, 16, 4
+Pose3D: KK rise, 19, 3
+Pose3D: KK rise, 22, 3
+
+; KK jump
+[Begin Action 5210]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK jump, 20, 4
+Pose3D: KK jump, 15, 4
+Pose3D: KK jump, 10, -1
+
+; KK dizzy
+[Begin Action 5300]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK dizzy, 0, 6
+Pose3D: KK dizzy, 5, 6
+Pose3D: KK dizzy, 10, 6
+Pose3D: KK dizzy, 15, 6
+Pose3D: KK dizzy, 20, 6
+Pose3D: KK dizzy, 25, 6
+Pose3D: KK dizzy, 30, 6
+Pose3D: KK dizzy, 35, 6
+
+; KK taunt
+[Begin Action 195]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK taunt, 4, 4
+Pose3D: KK taunt, 8, 6
+Pose3D: KK taunt, 14, 6
+Pose3D: KK taunt, 20, 6
+Pose3D: KK taunt, 26, 6
+Pose3D: KK taunt, 32, 6
+Pose3D: KK taunt, 36, 4
+
+; KK jab
+[Begin Action 200]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK jab, 1, 3
+Clsn1: 1
+ Clsn1[0] = 55,-314, 203,-243
+Pose3D: KK jab, 3, 3
+Pose3D: KK jab, 9, 4
+
+; KK cross
+[Begin Action 210]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK cross, 2, 2
+Pose3D: KK cross, 4, 3
+Clsn1: 1
+ Clsn1[0] = 55,-332, 232,-221
+Pose3D: KK cross, 7, 4
+Pose3D: KK cross, 10, 5
+Pose3D: KK cross, 16, 4
+Pose3D: KK cross, 20, 3
+
+; KK strong punch
+[Begin Action 220]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK strong punch, 2, 3
+Pose3D: KK strong punch, 5, 4
+Pose3D: KK strong punch, 9, 5
+Clsn1: 1
+ Clsn1[0] = 66,-320, 265,-188
+Pose3D: KK strong punch, 12, 4
+Pose3D: KK strong punch, 15, 8
+Pose3D: KK strong punch, 24, 6
+Pose3D: KK strong punch, 30, 4
+
+; KK low kick
+[Begin Action 230]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK low kick, 2, 3
+Clsn1: 1
+ Clsn1[0] = 66,-144, 221,-22
+Pose3D: KK low kick, 5, 3
+Pose3D: KK low kick, 8, 2
+Pose3D: KK low kick, 11, 3
+Pose3D: KK low kick, 14, 3
+
+; KK middle kick
+[Begin Action 240]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK middle kick, 2, 3
+Pose3D: KK middle kick, 4, 3
+Clsn1: 1
+ Clsn1[0] = 66,-254, 243,-155
+Pose3D: KK middle kick, 7, 4
+Pose3D: KK middle kick, 10, 3
+Pose3D: KK middle kick, 16, 4
+Pose3D: KK middle kick, 19, 3
+
+; KK high kick
+[Begin Action 250]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK high kick, 2, 3
+Pose3D: KK high kick, 5, 5
+Clsn1: 1
+ Clsn1[0] = 66,-398, 243,-221
+Pose3D: KK high kick, 8, 4
+Pose3D: KK high kick, 11, 5
+Pose3D: KK high kick, 18, 5
+Pose3D: KK high kick, 23, 4
+
+; KK crouch jab
+[Begin Action 400]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch jab, 1, 3
+Clsn1: 1
+ Clsn1[0] = 55,-199, 210,-122
+Pose3D: KK crouch jab, 3, 3
+Pose3D: KK crouch jab, 8, 4
+
+; KK crouch cross
+[Begin Action 410]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch cross, 1, 2
+Pose3D: KK crouch cross, 3, 3
+Clsn1: 1
+ Clsn1[0] = 55,-210, 232,-99
+Pose3D: KK crouch cross, 6, 4
+Pose3D: KK crouch cross, 9, 4
+Pose3D: KK crouch cross, 14, 4
+
+; KK uppercut
+[Begin Action 420]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK uppercut, 2, 3
+Pose3D: KK uppercut, 4, 4
+Clsn1: 1
+ Clsn1[0] = 22,-354, 177,-133
+Pose3D: KK uppercut, 6, 2
+Clsn1: 1
+ Clsn1[0] = 22,-442, 166,-221
+Pose3D: KK uppercut, 8, 5
+Pose3D: KK uppercut, 13, 7
+Pose3D: KK uppercut, 19, 6
+Pose3D: KK uppercut, 23, 4
+
+; KK crouch kick
+[Begin Action 430]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch kick, 2, 3
+Clsn1: 1
+ Clsn1[0] = 66,-80, 221,0
+Pose3D: KK crouch kick, 4, 3
+Pose3D: KK crouch kick, 7, 2
+Pose3D: KK crouch kick, 11, 3
+
+; KK crouch long kick
+[Begin Action 440]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch long kick, 2, 3
+Pose3D: KK crouch long kick, 4, 2
+Clsn1: 1
+ Clsn1[0] = 66,-88, 254,0
+Pose3D: KK crouch long kick, 7, 4
+Pose3D: KK crouch long kick, 10, 3
+Pose3D: KK crouch long kick, 16, 4
+Pose3D: KK crouch long kick, 19, 3
+
+; KK sweep
+[Begin Action 450]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK sweep, 2, 3
+Pose3D: KK sweep, 5, 4
+Pose3D: KK sweep, 7, 2
+Clsn1: 1
+ Clsn1[0] = 44,-80, 254,0
+Pose3D: KK sweep, 9, 5
+Pose3D: KK sweep, 13, 5
+Pose3D: KK sweep, 18, 5
+Pose3D: KK sweep, 22, 4
+
+; KK air punch
+[Begin Action 600]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK air punch, 2, 3
+Clsn1: 1
+ Clsn1[0] = 55,-298, 221,-199
+Pose3D: KK air punch, 5, -1
+
+; KK air cross
+[Begin Action 610]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK air cross, 2, 4
+Clsn1: 1
+ Clsn1[0] = 55,-287, 221,-166
+Pose3D: KK air cross, 6, 7
+Pose3D: KK air cross, 13, 5
+Pose3D: KK air cross, 18, -1
+
+; KK air hammer
+[Begin Action 620]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK air hammer, 3, 4
+Pose3D: KK air hammer, 7, 4
+Pose3D: KK air hammer, 10, 2
+Clsn1: 1
+ Clsn1[0] = 22,-287, 221,-111
+Pose3D: KK air hammer, 13, 8
+Pose3D: KK air hammer, 22, -1
+
+; KK air knee
+[Begin Action 630]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK air knee, 2, 3
+Clsn1: 1
+ Clsn1[0] = 22,-243, 155,-111
+Pose3D: KK air knee, 5, -1
+
+; KK air kick
+[Begin Action 640]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK air kick, 2, 4
+Clsn1: 1
+ Clsn1[0] = 44,-210, 243,-66
+Pose3D: KK air kick, 6, 8
+Pose3D: KK air kick, 14, 5
+Pose3D: KK air kick, 18, -1
+
+; KK air round kick
+[Begin Action 650]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK air round kick, 2, 3
+Pose3D: KK air round kick, 4, 3
+Clsn1: 1
+ Clsn1[0] = 55,-287, 243,-155
+Pose3D: KK air round kick, 7, 5
+Pose3D: KK air round kick, 11, 6
+Pose3D: KK air round kick, 18, -1
+
+; KK throw
+[Begin Action 800]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK throw, 2, 3
+Clsn1: 1
+ Clsn1[0] = 22,-309, 188,-133
+Pose3D: KK throw, 4, 6
+Pose3D: KK throw, 44, 10
+
+; KK throw
+[Begin Action 810]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK throw, 4, 6
+Pose3D: KK throw, 12, 4
+Pose3D: KK throw, 17, 4
+Pose3D: KK throw, 20, 10
+Pose3D: KK throw, 28, 4
+Pose3D: KK throw, 32, 4
+Pose3D: KK throw, 38, 10
+Pose3D: KK throw, 44, 6
+
+; KK seal
+[Begin Action 1000]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK seal, 2, 3
+Pose3D: KK seal, 4, 8
+Pose3D: KK seal, 8, 3
+
+; KK seal
+[Begin Action 1010]
+Pose3D: KK seal, 4, -1
+
+; KK flip
+[Begin Action 1020]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK flip, 28, 3
+Pose3D: KK flip, 32, 5
+
+; KK seal
+[Begin Action 1021]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK seal, 4, 5
+Pose3D: KK seal, 27, 5
+
+; KK seal
+[Begin Action 1050]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK seal, 2, 3
+Pose3D: KK seal, 4, 7
+Pose3D: KK seal, 10, 7
+Pose3D: KK seal, 16, 7
+Pose3D: KK seal, 27, 4
+
+; KK stance
+[Begin Action 1450]
+Pose3D: KK stance, 0, -1
+
+; KK stance
+[Begin Action 1060]
+Pose3D: KK stance, 0, 7
+Pose3D: KK stance, 8, 7
+Pose3D: KK stance, 16, 7
+Pose3D: KK stance, 24, 7
+Pose3D: KK stance, 32, 7
+Pose3D: KK stance, 40, 7
+
+; KK cross
+[Begin Action 1070]
+Pose3D: KK cross, 2, 2
+Pose3D: KK cross, 4, 3
+Clsn1: 1
+ Clsn1[0] = 55,-332, 232,-221
+Pose3D: KK cross, 7, 4
+Pose3D: KK cross, 10, 5
+Pose3D: KK cross, 16, 4
+Pose3D: KK cross, 20, 3
+
+; KK strong punch
+[Begin Action 1075]
+Pose3D: KK strong punch, 2, 3
+Pose3D: KK strong punch, 5, 4
+Pose3D: KK strong punch, 9, 4
+Clsn1: 1
+ Clsn1[0] = 66,-320, 265,-188
+Pose3D: KK strong punch, 12, 4
+Pose3D: KK strong punch, 15, 7
+Pose3D: KK strong punch, 24, 4
+
+; KK seal
+[Begin Action 1080]
+Pose3D: KK seal, 4, 4
+Pose3D: KK seal, 8, 8
+
+; KK wall
+[Begin Action 1100]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK wall, 0, 3
+Pose3D: KK wall, 2, 3
+Pose3D: KK wall, 4, 3
+
+; KK wall
+[Begin Action 1110]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK wall, 8, 4
+Pose3D: KK wall, 14, 8
+Pose3D: KK wall, 18, -1
+
+; KK dive
+[Begin Action 1120]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK dive, 5, 3
+Clsn1: 1
+ Clsn1[0] = 11,-155, 166,11
+Pose3D: KK dive, 9, 3
+Clsn1: 1
+ Clsn1[0] = 11,-155, 166,11
+Pose3D: KK dive, 14, -1
+
+; KK rake
+[Begin Action 1200]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK rake, 2, 3
+Clsn1: 1
+ Clsn1[0] = 44,-332, 232,-199
+Pose3D: KK rake, 4, 3
+Pose3D: KK rake, 6, 2
+Clsn1: 1
+ Clsn1[0] = 44,-332, 232,-199
+Pose3D: KK rake, 8, 3
+Pose3D: KK rake, 10, 2
+Clsn1: 1
+ Clsn1[0] = 44,-332, 232,-199
+Pose3D: KK rake, 12, 3
+Pose3D: KK rake, 14, 2
+Clsn1: 1
+ Clsn1[0] = 44,-332, 232,-199
+Pose3D: KK rake, 16, 3
+Pose3D: KK rake, 18, 3
+Pose3D: KK rake, 20, 4
+Clsn1: 1
+ Clsn1[0] = 66,-320, 265,-188
+Pose3D: KK rake, 24, 4
+Pose3D: KK rake, 27, 8
+Pose3D: KK rake, 32, 6
+Pose3D: KK rake, 37, 4
+
+; KK pounce
+[Begin Action 1300]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK pounce, 2, 3
+Pose3D: KK pounce, 5, 3
+Pose3D: KK pounce, 8, 4
+Pose3D: KK pounce, 10, 3
+
+; KK pounce
+[Begin Action 1310]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Clsn1: 1
+ Clsn1[0] = 22,-221, 232,-66
+Pose3D: KK pounce, 14, 4
+Clsn1: 1
+ Clsn1[0] = 22,-221, 232,-66
+Pose3D: KK pounce, 22, -1
+
+; KK rake
+[Begin Action 1320]
+Clsn2Default: 2
+ Clsn2[0] = -66,-309, 71,-77
+ Clsn2[1] = -27,-398, 53,-309
+Pose3D: KK rake, 4, 3
+Pose3D: KK rake, 6, 2
+Pose3D: KK rake, 8, 3
+Pose3D: KK rake, 10, 2
+
+; KK flip
+[Begin Action 1330]
+Clsn2Default: 1
+ Clsn2[0] = -75,-276, 75,-99
+Pose3D: KK flip, 36, 4
+Pose3D: KK flip, 28, 4
+Pose3D: KK flip, 24, 4
+Pose3D: KK flip, 22, 4
+Pose3D: KK flip, 18, 4
+Pose3D: KK flip, 14, 4
+Pose3D: KK flip, 10, 4
+Pose3D: KK flip, 6, -1
+
+; KK crouch down
+[Begin Action 1340]
+Clsn2Default: 2
+ Clsn2[0] = -75,-188, 80,0
+ Clsn2[1] = -27,-265, 66,-188
+Pose3D: KK crouch down, 6, 10
+Pose3D: KK crouch down, 3, 4
+Pose3D: KK crouch down, 1, 3
+
+; KK seal
+[Begin Action 1400]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK seal, 2, 3
+Pose3D: KK seal, 4, 8
+Pose3D: KK seal, 12, 8
+Pose3D: KK seal, 20, 8
+Pose3D: KK seal, 27, 5
+
+; KK seal
+[Begin Action 3000]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK seal, 2, 3
+Pose3D: KK seal, 4, 6
+Pose3D: KK seal, 10, -1
+
+; KK run
+[Begin Action 3010]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 0, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 2, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 4, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 6, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 8, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 10, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 12, 2
+Clsn1: 1
+ Clsn1[0] = -22,-332, 155,-66
+Pose3D: KK run, 14, 2
+
+; KK seal
+[Begin Action 3020]
+Pose3D: KK seal, 4, -1
+
+; KK strong punch
+[Begin Action 3030]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK strong punch, 5, 3
+Pose3D: KK strong punch, 9, 5
+Clsn1: 1
+ Clsn1[0] = 22,-354, 265,-133
+Pose3D: KK strong punch, 12, 4
+Pose3D: KK strong punch, 15, 12
+Pose3D: KK strong punch, 20, 10
+Pose3D: KK strong punch, 24, 8
+Pose3D: KK strong punch, 30, 5
+
+; KK dash
+[Begin Action 3040]
+Clsn2Default: 2
+ Clsn2[0] = -66,-287, 66,0
+ Clsn2[1] = -27,-387, 53,-287
+Pose3D: KK dash, 8, 16
+Pose3D: KK stance, 0, 8
+
+; lifted by Kage
+[Begin Action 820]
+5000,0, 0,0, 6
+5010,10, 0,0, 8
+5031,10, 0,0, 8
+5041,10, 0,0, -1
+
+; hurled by Kage
+[Begin Action 821]
+5041,10, 0,0, 6
+5031,30, 0,0, 8
+5031,40, 0,0, -1
+
+; under the claws of Kage
+[Begin Action 1325]
+5031,30, 0,0, 4
+5041,0, 0,0, 4
+5041,10, 0,0, -1
+
+; tktk01/tktk01/Dark1, Effekseer
+[Begin Action 1005]
+1005,0, 0,0, 2, , A
+1005,1, 0,0, 2, , A
+1005,2, 0,0, 2, , A
+1005,3, 0,0, 2, , A
+1005,4, 0,0, 2, , A
+1005,5, 0,0, 2, , A
+1005,6, 0,0, 2, , A
+1005,7, 0,0, 2, , A
+1005,8, 0,0, 2, , A
+1005,9, 0,0, 2, , A
+1005,10, 0,0, 2, , A
+1005,11, 0,0, 2, , A
+1005,12, 0,0, 2, , A
+1005,13, 0,0, 2, , A
+1005,14, 0,0, 2, , A
+1005,15, 0,0, 2, , A
+1005,16, 0,0, 2, , A
+-1,0, 0,0, 1
+
+; tktk02/tktk02/Dark1, Effekseer
+[Begin Action 1065]
+1065,0, 0,0, 2, , A
+1065,1, 0,0, 2, , A
+1065,2, 0,0, 2, , A
+1065,3, 0,0, 2, , A
+1065,4, 0,0, 2, , A
+1065,5, 0,0, 2, , A
+1065,6, 0,0, 2, , A
+1065,7, 0,0, 2, , A
+1065,8, 0,0, 2, , A
+1065,9, 0,0, 2, , A
+1065,10, 0,0, 2, , A
+1065,11, 0,0, 2, , A
+1065,12, 0,0, 2, , A
+1065,13, 0,0, 2, , A
+1065,14, 0,0, 2, , A
+-1,0, 0,0, 1
+
+; tktk02/tktk02/Claw1, Effekseer
+[Begin Action 1205]
+1205,0, 0,0, 2, , A
+1205,1, 0,0, 2, , A
+1205,2, 0,0, 2, , A
+1205,3, 0,0, 2, , A
+1205,4, 0,0, 2, , A
+1205,5, 0,0, 2, , A
+1205,6, 0,0, 2, , A
+1205,7, 0,0, 2, , A
+1205,8, 0,0, 2, , A
+1205,9, 0,0, 2, , A
+1205,10, 0,0, 2, , A
+1205,11, 0,0, 2, , A
+1205,12, 0,0, 2, , A
+1205,13, 0,0, 2, , A
+1205,14, 0,0, 2, , A
+1205,15, 0,0, 2, , A
+1205,16, 0,0, 2, , A
+-1,0, 0,0, 1
+
+; tktk01/tktk01/Dark3, Effekseer
+[Begin Action 3005]
+3005,0, 0,0, 2, , A
+3005,1, 0,0, 2, , A
+3005,2, 0,0, 2, , A
+3005,3, 0,0, 2, , A
+3005,4, 0,0, 2, , A
+3005,5, 0,0, 2, , A
+3005,6, 0,0, 2, , A
+3005,7, 0,0, 2, , A
+3005,8, 0,0, 2, , A
+3005,9, 0,0, 2, , A
+3005,10, 0,0, 2, , A
+3005,11, 0,0, 2, , A
+3005,12, 0,0, 2, , A
+3005,13, 0,0, 2, , A
+3005,14, 0,0, 2, , A
+3005,15, 0,0, 2, , A
+-1,0, 0,0, 1
+
+; tktk01/tktk01/Blow6, Effekseer
+[Begin Action 7000]
+7000,0, 0,0, 2, , A
+7000,1, 0,0, 2, , A
+7000,2, 0,0, 2, , A
+7000,3, 0,0, 2, , A
+7000,4, 0,0, 2, , A
+7000,5, 0,0, 2, , A
+7000,6, 0,0, 2, , A
+7000,7, 0,0, 2, , A
+7000,8, 0,0, 2, , A
+7000,9, 0,0, 2, , A
+7000,10, 0,0, 2, , A
+7000,11, 0,0, 2, , A
+7000,12, 0,0, 2, , A
+7000,13, 0,0, 2, , A
+7000,14, 0,0, 2, , A
+-1,0, 0,0, 1
+
+; tktk02/tktk02/Gun6, Effekseer
+[Begin Action 7001]
+7001,0, 0,0, 2, , A
+7001,1, 0,0, 2, , A
+7001,2, 0,0, 2, , A
+7001,3, 0,0, 2, , A
+7001,4, 0,0, 2, , A
+7001,5, 0,0, 2, , A
+7001,6, 0,0, 2, , A
+7001,7, 0,0, 2, , A
+7001,8, 0,0, 2, , A
+7001,9, 0,0, 2, , A
+7001,10, 0,0, 2, , A
+7001,11, 0,0, 2, , A
+7001,12, 0,0, 2, , A
+-1,0, 0,0, 2
+-1,0, 0,0, 1
+
+; 02_Tktk03/ToonHit, Effekseer
+[Begin Action 7002]
+7002,0, 0,0, 2, , A
+7002,1, 0,0, 2, , A
+7002,2, 0,0, 2, , A
+7002,3, 0,0, 2, , A
+7002,4, 0,0, 2, , A
+7002,5, 0,0, 2, , A
+7002,6, 0,0, 2, , A
+7002,7, 0,0, 2, , A
+7002,8, 0,0, 2, , A
+7002,9, 0,0, 2, , A
+7002,10, 0,0, 2, , A
+7002,11, 0,0, 2, , A
+7002,12, 0,0, 2, , A
+7002,13, 0,0, 2, , A
+7002,14, 0,0, 2, , A
+7002,15, 0,0, 2, , A
+7002,16, 0,0, 2, , A
+7002,17, 0,0, 2, , A
+7002,18, 0,0, 2, , A
+7002,19, 0,0, 2, , A
+7002,20, 0,0, 2, , A
+7002,21, 0,0, 2, , A
+-1,0, 0,0, 2
+-1,0, 0,0, 1
+
+; tktk01/tktk01/hozyo3, Effekseer
+[Begin Action 7051]
+7051,0, 0,0, 2, , A
+7051,1, 0,0, 2, , A
+7051,2, 0,0, 2, , A
+7051,3, 0,0, 2, , A
+7051,4, 0,0, 2, , A
+7051,5, 0,0, 2, , A
+7051,6, 0,0, 2, , A
+7051,7, 0,0, 2, , A
+7051,8, 0,0, 2, , A
+7051,9, 0,0, 2, , A
+7051,10, 0,0, 2, , A
+7051,11, 0,0, 2, , A
+7051,12, 0,0, 2, , A
+-1,0, 0,0, 1

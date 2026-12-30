@@ -1,0 +1,2452 @@
+[
+{
+"name": "KK_stance@0",
+"clip": "KK stance",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_stance@8",
+"clip": "KK stance",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_stance@16",
+"clip": "KK stance",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_stance@24",
+"clip": "KK stance",
+"frames": [
+24
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_stance@32",
+"clip": "KK stance",
+"frames": [
+32
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_stance@40",
+"clip": "KK stance",
+"frames": [
+40
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_turn@2",
+"clip": "KK turn",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_turn@4",
+"clip": "KK turn",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_turn@6",
+"clip": "KK turn",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_down@3",
+"clip": "KK crouch down",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_down@6",
+"clip": "KK crouch down",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_down@1",
+"clip": "KK crouch down",
+"frames": [
+1
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_down@5",
+"clip": "KK crouch down",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@0",
+"clip": "KK walk",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@3",
+"clip": "KK walk",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@6",
+"clip": "KK walk",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@9",
+"clip": "KK walk",
+"frames": [
+9
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@12",
+"clip": "KK walk",
+"frames": [
+12
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@16",
+"clip": "KK walk",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@19",
+"clip": "KK walk",
+"frames": [
+19
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@22",
+"clip": "KK walk",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@25",
+"clip": "KK walk",
+"frames": [
+25
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_walk@28",
+"clip": "KK walk",
+"frames": [
+28
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_down@2",
+"clip": "KK crouch down",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_down@4",
+"clip": "KK crouch down",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@0",
+"clip": "KK jump",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@5",
+"clip": "KK jump",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@10",
+"clip": "KK jump",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@15",
+"clip": "KK jump",
+"frames": [
+15
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@20",
+"clip": "KK jump",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@26",
+"clip": "KK jump",
+"frames": [
+26
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@32",
+"clip": "KK jump",
+"frames": [
+32
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@37",
+"clip": "KK jump",
+"frames": [
+37
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jump@42",
+"clip": "KK jump",
+"frames": [
+42
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@0",
+"clip": "KK flip",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@6",
+"clip": "KK flip",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@10",
+"clip": "KK flip",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@14",
+"clip": "KK flip",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@18",
+"clip": "KK flip",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@22",
+"clip": "KK flip",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+null,
+null,
+{
+"name": "KK_flip@36",
+"clip": "KK flip",
+"frames": [
+36
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_run@0",
+"clip": "KK run",
+"frames": [
+0
+],
+"ground": true,
+"lift": 0
+},
+{
+"name": "KK_run@2",
+"clip": "KK run",
+"frames": [
+2
+],
+"ground": true,
+"lift": 0
+},
+{
+"name": "KK_run@4",
+"clip": "KK run",
+"frames": [
+4
+],
+"ground": true,
+"lift": 0.06
+},
+{
+"name": "KK_run@6",
+"clip": "KK run",
+"frames": [
+6
+],
+"ground": true,
+"lift": 0.04
+},
+{
+"name": "KK_run@8",
+"clip": "KK run",
+"frames": [
+8
+],
+"ground": true,
+"lift": 0
+},
+{
+"name": "KK_run@10",
+"clip": "KK run",
+"frames": [
+10
+],
+"ground": true,
+"lift": 0
+},
+{
+"name": "KK_run@12",
+"clip": "KK run",
+"frames": [
+12
+],
+"ground": true,
+"lift": 0.06
+},
+{
+"name": "KK_run@14",
+"clip": "KK run",
+"frames": [
+14
+],
+"ground": true,
+"lift": 0.04
+},
+{
+"name": "KK_guard_air@0",
+"clip": "KK guard air",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard@2",
+"clip": "KK guard",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard@4",
+"clip": "KK guard",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_low@2",
+"clip": "KK guard low",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_low@4",
+"clip": "KK guard low",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_air@2",
+"clip": "KK guard air",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_air@4",
+"clip": "KK guard air",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard@8",
+"clip": "KK guard",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard@11",
+"clip": "KK guard",
+"frames": [
+11
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard@14",
+"clip": "KK guard",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_low@8",
+"clip": "KK guard low",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_low@11",
+"clip": "KK guard low",
+"frames": [
+11
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_guard_low@14",
+"clip": "KK guard low",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@0",
+"clip": "KK dizzy",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@10",
+"clip": "KK dizzy",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@20",
+"clip": "KK dizzy",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@30",
+"clip": "KK dizzy",
+"frames": [
+30
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_stance@20",
+"clip": "KK stance",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@4",
+"clip": "KK win",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@10",
+"clip": "KK win",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@16",
+"clip": "KK win",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@22",
+"clip": "KK win",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@28",
+"clip": "KK win",
+"frames": [
+28
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@36",
+"clip": "KK win",
+"frames": [
+36
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_win@50",
+"clip": "KK win",
+"frames": [
+50
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@0",
+"clip": "KK intro",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@14",
+"clip": "KK intro",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@20",
+"clip": "KK intro",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@26",
+"clip": "KK intro",
+"frames": [
+26
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@40",
+"clip": "KK intro",
+"frames": [
+40
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@45",
+"clip": "KK intro",
+"frames": [
+45
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_intro@50",
+"clip": "KK intro",
+"frames": [
+50
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@2",
+"clip": "KK hit high",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@3",
+"clip": "KK hit high",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@4",
+"clip": "KK hit high",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@13",
+"clip": "KK hit high",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@15",
+"clip": "KK hit high",
+"frames": [
+15
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@10",
+"clip": "KK hit high",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_high@7",
+"clip": "KK hit high",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@2",
+"clip": "KK hit low",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@3",
+"clip": "KK hit low",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@4",
+"clip": "KK hit low",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@13",
+"clip": "KK hit low",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@15",
+"clip": "KK hit low",
+"frames": [
+15
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@10",
+"clip": "KK hit low",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_low@7",
+"clip": "KK hit low",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@2",
+"clip": "KK hit crouch",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@3",
+"clip": "KK hit crouch",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@4",
+"clip": "KK hit crouch",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@13",
+"clip": "KK hit crouch",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@15",
+"clip": "KK hit crouch",
+"frames": [
+15
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@10",
+"clip": "KK hit crouch",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_hit_crouch@7",
+"clip": "KK hit crouch",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@2",
+"clip": "KK fall",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@4",
+"clip": "KK fall",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@6",
+"clip": "KK fall",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@8",
+"clip": "KK fall",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@12",
+"clip": "KK fall",
+"frames": [
+12
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@16",
+"clip": "KK fall",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@22",
+"clip": "KK fall",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_fall@28",
+"clip": "KK fall",
+"frames": [
+28
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_trip@2",
+"clip": "KK trip",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_trip@5",
+"clip": "KK trip",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_down@5",
+"clip": "KK down",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@2",
+"clip": "KK rise",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@5",
+"clip": "KK rise",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@7",
+"clip": "KK rise",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@10",
+"clip": "KK rise",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@13",
+"clip": "KK rise",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@16",
+"clip": "KK rise",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@19",
+"clip": "KK rise",
+"frames": [
+19
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rise@22",
+"clip": "KK rise",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_down@0",
+"clip": "KK down",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_down@2",
+"clip": "KK down",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@5",
+"clip": "KK dizzy",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@15",
+"clip": "KK dizzy",
+"frames": [
+15
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@25",
+"clip": "KK dizzy",
+"frames": [
+25
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dizzy@35",
+"clip": "KK dizzy",
+"frames": [
+35
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@4",
+"clip": "KK taunt",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@8",
+"clip": "KK taunt",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@14",
+"clip": "KK taunt",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@20",
+"clip": "KK taunt",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@26",
+"clip": "KK taunt",
+"frames": [
+26
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@32",
+"clip": "KK taunt",
+"frames": [
+32
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_taunt@36",
+"clip": "KK taunt",
+"frames": [
+36
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jab@1",
+"clip": "KK jab",
+"frames": [
+1
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jab@3",
+"clip": "KK jab",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_jab@9",
+"clip": "KK jab",
+"frames": [
+9
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_cross@2",
+"clip": "KK cross",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_cross@4",
+"clip": "KK cross",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_cross@7",
+"clip": "KK cross",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_cross@10",
+"clip": "KK cross",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_cross@16",
+"clip": "KK cross",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_cross@20",
+"clip": "KK cross",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@2",
+"clip": "KK strong punch",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@5",
+"clip": "KK strong punch",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@9",
+"clip": "KK strong punch",
+"frames": [
+9
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@12",
+"clip": "KK strong punch",
+"frames": [
+12
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@15",
+"clip": "KK strong punch",
+"frames": [
+15
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@24",
+"clip": "KK strong punch",
+"frames": [
+24
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@30",
+"clip": "KK strong punch",
+"frames": [
+30
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_low_kick@2",
+"clip": "KK low kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_low_kick@5",
+"clip": "KK low kick",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_low_kick@8",
+"clip": "KK low kick",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_low_kick@11",
+"clip": "KK low kick",
+"frames": [
+11
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_low_kick@14",
+"clip": "KK low kick",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_middle_kick@2",
+"clip": "KK middle kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_middle_kick@4",
+"clip": "KK middle kick",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_middle_kick@7",
+"clip": "KK middle kick",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_middle_kick@10",
+"clip": "KK middle kick",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_middle_kick@16",
+"clip": "KK middle kick",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_middle_kick@19",
+"clip": "KK middle kick",
+"frames": [
+19
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_high_kick@2",
+"clip": "KK high kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_high_kick@5",
+"clip": "KK high kick",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_high_kick@8",
+"clip": "KK high kick",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_high_kick@11",
+"clip": "KK high kick",
+"frames": [
+11
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_high_kick@18",
+"clip": "KK high kick",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_high_kick@23",
+"clip": "KK high kick",
+"frames": [
+23
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_jab@1",
+"clip": "KK crouch jab",
+"frames": [
+1
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_jab@3",
+"clip": "KK crouch jab",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_jab@8",
+"clip": "KK crouch jab",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_cross@1",
+"clip": "KK crouch cross",
+"frames": [
+1
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_cross@3",
+"clip": "KK crouch cross",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_cross@6",
+"clip": "KK crouch cross",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_cross@9",
+"clip": "KK crouch cross",
+"frames": [
+9
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_cross@14",
+"clip": "KK crouch cross",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@2",
+"clip": "KK uppercut",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@4",
+"clip": "KK uppercut",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@6",
+"clip": "KK uppercut",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@8",
+"clip": "KK uppercut",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@13",
+"clip": "KK uppercut",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@19",
+"clip": "KK uppercut",
+"frames": [
+19
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_uppercut@23",
+"clip": "KK uppercut",
+"frames": [
+23
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_kick@2",
+"clip": "KK crouch kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_kick@4",
+"clip": "KK crouch kick",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_kick@7",
+"clip": "KK crouch kick",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_kick@11",
+"clip": "KK crouch kick",
+"frames": [
+11
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_long_kick@2",
+"clip": "KK crouch long kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_long_kick@4",
+"clip": "KK crouch long kick",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_long_kick@7",
+"clip": "KK crouch long kick",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_long_kick@10",
+"clip": "KK crouch long kick",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_long_kick@16",
+"clip": "KK crouch long kick",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_crouch_long_kick@19",
+"clip": "KK crouch long kick",
+"frames": [
+19
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@2",
+"clip": "KK sweep",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@5",
+"clip": "KK sweep",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@7",
+"clip": "KK sweep",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@9",
+"clip": "KK sweep",
+"frames": [
+9
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@13",
+"clip": "KK sweep",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@18",
+"clip": "KK sweep",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_sweep@22",
+"clip": "KK sweep",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_punch@2",
+"clip": "KK air punch",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_punch@5",
+"clip": "KK air punch",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_cross@2",
+"clip": "KK air cross",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_cross@6",
+"clip": "KK air cross",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_cross@13",
+"clip": "KK air cross",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_cross@18",
+"clip": "KK air cross",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_hammer@3",
+"clip": "KK air hammer",
+"frames": [
+3
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_hammer@7",
+"clip": "KK air hammer",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_hammer@10",
+"clip": "KK air hammer",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_hammer@13",
+"clip": "KK air hammer",
+"frames": [
+13
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_hammer@22",
+"clip": "KK air hammer",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_knee@2",
+"clip": "KK air knee",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_knee@5",
+"clip": "KK air knee",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_kick@2",
+"clip": "KK air kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_kick@6",
+"clip": "KK air kick",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_kick@14",
+"clip": "KK air kick",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_kick@18",
+"clip": "KK air kick",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_round_kick@2",
+"clip": "KK air round kick",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_round_kick@4",
+"clip": "KK air round kick",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_round_kick@7",
+"clip": "KK air round kick",
+"frames": [
+7
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_round_kick@11",
+"clip": "KK air round kick",
+"frames": [
+11
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_air_round_kick@18",
+"clip": "KK air round kick",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@2",
+"clip": "KK throw",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@4",
+"clip": "KK throw",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@44",
+"clip": "KK throw",
+"frames": [
+44
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@12",
+"clip": "KK throw",
+"frames": [
+12
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@17",
+"clip": "KK throw",
+"frames": [
+17
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@20",
+"clip": "KK throw",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@28",
+"clip": "KK throw",
+"frames": [
+28
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@32",
+"clip": "KK throw",
+"frames": [
+32
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_throw@38",
+"clip": "KK throw",
+"frames": [
+38
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@2",
+"clip": "KK seal",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@4",
+"clip": "KK seal",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@8",
+"clip": "KK seal",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@27",
+"clip": "KK seal",
+"frames": [
+27
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@10",
+"clip": "KK seal",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@16",
+"clip": "KK seal",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_wall@0",
+"clip": "KK wall",
+"frames": [
+0
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_wall@2",
+"clip": "KK wall",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_wall@4",
+"clip": "KK wall",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_wall@8",
+"clip": "KK wall",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_wall@14",
+"clip": "KK wall",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_wall@18",
+"clip": "KK wall",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dive@5",
+"clip": "KK dive",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dive@9",
+"clip": "KK dive",
+"frames": [
+9
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dive@14",
+"clip": "KK dive",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@2",
+"clip": "KK rake",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@4",
+"clip": "KK rake",
+"frames": [
+4
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@6",
+"clip": "KK rake",
+"frames": [
+6
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@8",
+"clip": "KK rake",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@10",
+"clip": "KK rake",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@12",
+"clip": "KK rake",
+"frames": [
+12
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@14",
+"clip": "KK rake",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@16",
+"clip": "KK rake",
+"frames": [
+16
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@18",
+"clip": "KK rake",
+"frames": [
+18
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@20",
+"clip": "KK rake",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@24",
+"clip": "KK rake",
+"frames": [
+24
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@27",
+"clip": "KK rake",
+"frames": [
+27
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@32",
+"clip": "KK rake",
+"frames": [
+32
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_rake@37",
+"clip": "KK rake",
+"frames": [
+37
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_pounce@2",
+"clip": "KK pounce",
+"frames": [
+2
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_pounce@5",
+"clip": "KK pounce",
+"frames": [
+5
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_pounce@8",
+"clip": "KK pounce",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_pounce@10",
+"clip": "KK pounce",
+"frames": [
+10
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_pounce@14",
+"clip": "KK pounce",
+"frames": [
+14
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_pounce@22",
+"clip": "KK pounce",
+"frames": [
+22
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@12",
+"clip": "KK seal",
+"frames": [
+12
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_seal@20",
+"clip": "KK seal",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_dash@8",
+"clip": "KK dash",
+"frames": [
+8
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@24",
+"clip": "KK flip",
+"frames": [
+24
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@28",
+"clip": "KK flip",
+"frames": [
+28
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_flip@32",
+"clip": "KK flip",
+"frames": [
+32
+],
+"ground": false,
+"lift": 0
+},
+{
+"name": "KK_strong_punch@20",
+"clip": "KK strong punch",
+"frames": [
+20
+],
+"ground": false,
+"lift": 0
+}
+]
